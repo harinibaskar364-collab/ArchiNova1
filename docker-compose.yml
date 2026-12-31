@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  archinova-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: archinova_app
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=production
+      - PORT=8000
+      - DATABASE_URL=sqlite:////app/backend/data/anxshop.db
+      - ALLOWED_ORIGINS=*
+    volumes:
+      # Persistent volume for production SQLite database
+      - archinova_data:/app/backend/data
+
+volumes:
+  archinova_data:
+    driver: local

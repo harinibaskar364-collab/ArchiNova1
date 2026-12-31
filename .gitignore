@@ -1,0 +1,38 @@
+# Environments & Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node Dependencies & Build Outputs
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# Environment Variables & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Operating System & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Database files that are generated dynamically (keep seed.py and template db safe)
+*.db-journal
+*.sqlite3-journal
+
+# Temporary tunnels / executables
+cloudflared.exe
+*.log
